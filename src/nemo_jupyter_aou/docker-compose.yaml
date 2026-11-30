@@ -26,7 +26,7 @@ services:
     command: jupyter lab --ip=0.0.0.0 --port=8888 --no-browser --LabApp.token=''
   wondershaper:
     container_name: "wondershaper"
-    image: "us-west2-docker.pkg.dev/shared-pub-buckets-94mvrf/workbench-artifacts/app-wondershaper@sha256:d10279c22f794299d42906d63c2578a019a8a7a8164c8415f0110a0834c7d5c9"
+    image: "us-west2-docker.pkg.dev/shared-pub-buckets-94mvrf/workbench-artifacts/app-wondershaper@sha256:4b60ee0dcce7adf1f6e7adc1bf54059c373a37fbd3d0d88a6e890d7758a1e7a0"
     restart: always
     network_mode: "host"
     cap_add:
